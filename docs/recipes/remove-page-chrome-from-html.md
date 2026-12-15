@@ -69,7 +69,7 @@ Nice guide.
 
 - `:chrome` matches the `nav` and `footer` parts, and a paragraph that holds only a link.
 - `:meta` matches the page title and other metadata. `:main { display: contents; }` removes the `main` wrapper and keeps its content.
-- `dcs_explain` lists what each rule did. A row with an empty `after` was removed.
+- `dcs_explain` lists what each rule did. A row whose `after` is `NULL` was removed.
 - A page without `nav`, `main` or `footer` tags keeps more of its menus. Add your own selector, for example `h2:contains("Comments") { -dcs-prune: section; }` (not tested on this page).
 - `duck_blocks_to_md` comes from the `markdown` extension.
 
