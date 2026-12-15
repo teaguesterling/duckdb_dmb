@@ -3,9 +3,9 @@
 These are the working documents behind dmb, as the project wrote them. They record decisions and
 their reasons, and they use the project's own terms.
 
-- [The DCS design spec](superpowers/specs/2026-11-13-dcs-design.md) (approved 2026-11-13): what
+- [The DCS design spec](https://github.com/teaguesterling/duckdb_dmb/blob/main/docs/superpowers/specs/2026-11-13-dcs-design.md) (approved 2026-11-13): what
   DCS is, the duck_blocks vocabulary, the properties and the cascade.
-- [The v1 implementation plan](superpowers/plans/2026-11-13-dmb-v1.md): the build tasks, and
+- [The v1 implementation plan](https://github.com/teaguesterling/duckdb_dmb/blob/main/docs/superpowers/plans/2026-11-13-dmb-v1.md): the build tasks, and
   decisions D1–D11. These decisions record where dmb differs from the spec, such as the spelling
   of `:section()` and `:matches("…")`.
 
